@@ -1,9 +1,6 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
-import Card from "./component/Card";
-import Service from './component/Service';
+// import Service from './component/Service';
 import Appointment from './component/Appointment';
 
 function App() {
@@ -12,8 +9,8 @@ function App() {
 
   return (
     <>
-       <Appointment/> 
-      {/* <Service/>  */}
+       <Appointment/>
+       {/* <Service/>  */}
     </>
   )
 }

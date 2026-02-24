@@ -1,77 +1,58 @@
-.main{
-    min-height: 100vh;
-    background-color: hotpink;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 40px 20px;
+.main {
+  min-height: 100vh;
+  background: #e8c9cf;;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
 }
+
 .title {
-  margin-bottom: 30px;
-  font-size: 32px;
-  font-weight: 500;
+  color: black;
+  margin-bottom: 20px;
+  font-size: 45px;
 }
 
 .card {
+  height: 600px;
   background: #f2f2f2;
-  width: 600px;
+  width: 100%;
+  max-width: 600px;
   padding: 30px;
   border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
-
-.form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.row {
-  display: flex;
-  gap: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
 .field {
   display: flex;
   flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row .field {
   flex: 1;
 }
 
-.field label {
-  margin-bottom: 8px;
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.field input,
-.field select,
-.field textarea {
+input, select, textarea {
   padding: 10px;
-  border-radius: 8px;
+  border-radius: 6px;
   border: 1px solid #ccc;
-  font-size: 14px;
-  outline: none;
-}
-
-.field input:focus,
-.field select:focus,
-.field textarea:focus {
-  border-color: black;
-}
-
-/* Error Style */
-.error {
-  color: red;
-  font-size: 12px;
   margin-top: 5px;
 }
 
-.input-error {
-  border: 1px solid red !important;
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
 }
 
 .btn {
-  margin-top: 10px;
+  width: 100%;
   padding: 12px;
   background: black;
   color: white;
@@ -79,21 +60,18 @@
   border-radius: 8px;
   cursor: pointer;
   font-weight: bold;
-  letter-spacing: 1px;
+  margin-top: 10px;
 }
 
-.btn:hover {
-  background: #333;
-}
 
-/* Popup */
+
 .popup-overlay {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0,0,0,0.5);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -102,40 +80,15 @@
 .popup {
   background: white;
   padding: 30px;
-  border-radius: 12px;
+  border-radius: 10px;
   text-align: center;
-  width: 300px;
-  animation: popupAnim 0.3s ease;
 }
 
 .popup button {
   margin-top: 15px;
-  padding: 8px 20px;
+  padding: 8px 15px;
+  background: hotpink;
   border: none;
-  background: black;
   color: white;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.popup button:hover {
-  background: #333;
-}
-
-@keyframes popupAnim {
-  from {
-    transform: scale(0.8);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
-
-/* Responsive */
-@media (max-width: 600px) {
-  .row {
-    flex-direction: column;
-  }
+  border-radius: 5px;
 }

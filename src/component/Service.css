@@ -23,8 +23,8 @@
 }
 .buttons {
   display: flex;
+  flex-direction: row;
   justify-content: center;
-  flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 30px;
 }
@@ -34,7 +34,6 @@
   border: none;
   background: white;
   border-radius: 8px;
-  cursor: pointer;
   font-size: 14px;
   font-weight: bold;
   color: rgb(232, 42, 137);
@@ -43,7 +42,7 @@
 .btn-color {
   background: rgb(232, 42, 137);
   color: white;
-  border-radius: 8px;
+  border-radius: 7px;
 }
 
 .cards {
@@ -54,9 +53,8 @@
 
 .card {
   background: white;
-  height: 350px;
-  width: 322px;
-  border-radius: 10px;
+  width: 270px;
+  border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   display: flex;
